@@ -34,11 +34,11 @@ Vietnam National University, Ho Chi Minh City
 <div align="center">
 
 <a href="https://github.com/nam21-12-06">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nam21-12-06&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub Stats" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nam21-12-06&theme=transparent" alt="GitHub Stats" />
 </a>
 
 <a href="https://github.com/nam21-12-06">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nam21-12-06&layout=compact&langs_count=8&hide_border=true&theme=transparent" alt="Top Languages" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nam21-12-06&theme=transparent" alt="Top Languages" />
 </a>
 
 <br/>
@@ -227,10 +227,6 @@ I am interested in research collaborations, academic discussions, and opportunit
 ---
 
 <div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=nam21-12-06&style=flat-square&color=1F4E79&label=PROFILE+VIEWS" alt="Profile Views" />
-
-<br/><br/>
 
 <i>Learning, researching, and building interpretable and reliable AI systems.</i>
 
